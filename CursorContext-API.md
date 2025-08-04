@@ -184,8 +184,6 @@ do {
 }
 ```
 
-
-
 ## Error Handling
 
 All methods throw `CursorBoundsError`. Common errors:

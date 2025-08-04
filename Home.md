@@ -11,4 +11,3 @@
 
 ## Guides & Examples
 - **[Browser Detection](Browser-Detection)** - Configuring browser recognition
-- **[Common Use Cases](Common-Use-Cases)** - Real-world examples with playground references
